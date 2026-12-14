@@ -1,0 +1,24 @@
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
